@@ -1,0 +1,60 @@
+h1 {
+    color: rgb(2, 2, 24);
+    text-align: center;
+    background-color: rgb(112, 179, 241);
+    padding: 10px;
+}
+
+p {
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    background-color: rgba(92, 149, 227, 0.975);
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.sea {
+    background-color: rgb(135, 206, 235);
+    padding: 2px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgb(230, 174, 216);
+}
+
+h2 {
+    background-color: rgb(39, 209, 195);
+    
+    padding: 20px;
+    border-radius: 2px
+    color: rgb(0, 22, 69);
+    text-align: center  ;
+}
+.chapter-box {
+    border: 3px dotted rgb(0, 0, 0);  /* dashed border */
+    padding: 12px;                    /* space inside */
+    margin: 20px 0;                   /* space outside */
+    background-color: rgb(230, 237, 170); /* light background (optional) */
+    border-radius:50px;              /* rounded corners */
+}
+
+a:link {
+    color: black;        /* Before clicking */
+    text-decoration: none;
+}
+
+a:visited {
+    color: purple;       /* After clicking (visited) */
+}
+
+a:hover {
+    color: green;        /* When the mouse is over */
+}
+
+a:active {
+    color: green;        /* When clicking */
+}
